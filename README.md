@@ -99,3 +99,5 @@ MIT License. See [LICENSE](LICENSE).
 [Read the paper](paper/main.pdf). Run `python3 -B -W error paper/verify_paper.py` after installing the development dependencies. The figure generator requires separate experiment results in JSON format.
 
 Code is licensed under [MIT](LICENSE). The manuscript and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Contact: jouni@helminen.co
